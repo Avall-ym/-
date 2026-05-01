@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2026 百果山樂園購票須知</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --klook: #ff5722;
+            --booth1: #3b82f6;
+            --booth2: #8b5cf6;
+            --booth3: #10b981;
+            --dark: #1e293b;
+            --gray: #64748b;
+            --light: #f8fafc;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body {
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            margin: 0;
+            background-color: #f1f5f9;
+            color: var(--dark);
+            line-height: 1.5;
+        }
+
+        header {
+            background: white;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--booth1);
+        }
+        header h1 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: 1px; }
+        header p { margin: 5px 0 0; color: var(--gray); font-size: 14px; }
+
+        .container { padding: 15px; max-width: 500px; margin: 0 auto; }
+
+        /* 卡片通用樣式 */
+        .card {
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+        .card-header {
+            padding: 12px 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .card-header h2 { margin: 0; font-size: 17px; font-weight: 700; }
+        .card-price { font-weight: 800; font-size: 20px; }
+
+        .card-body { padding: 15px 20px; }
+        
+        /* 項目列表 */
+        .item-row {
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .item-row:last-child { border-bottom: none; }
+        .item-name { font-weight: 600; font-size: 15px; }
+        .item-rule { font-size: 12px; color: var(--gray); margin-top: 2px; }
+        .tag {
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-left: 8px;
+            white-space: nowrap;
+        }
+
+        /* 提醒區塊 */
+        .alert {
+            background: #fffbe6;
+            border: 1px solid #ffe58f;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            margin-bottom: 15px;
+            color: #856404;
+        }
+
+        /* 顏色主題 */
+        .klook-theme .card-header { background-color: var(--klook); }
+        .b1-theme .card-header { background-color: var(--booth1); }
+        .b2-theme .card-header { background-color: var(--booth2); }
+        .b3-theme .card-header { background-color: var(--booth3); }
+
+        .tag-blue { background: #dbeafe; color: #1e40af; }
+        .tag-purple { background: #f3e8ff; color: #6b21a8; }
+        .tag-orange { background: #ffedd5; color: #9a3412; }
+
+        footer { text-align: center; padding: 20px; color: var(--gray); font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>2026 百果山樂園購票須知</h1>
+    <p>現場設施項目與平台套票詳細說明</p>
+</header>
+
+<div class="container">
+
+    <div class="card klook-theme">
+        <div class="card-header">
+            <h2>Klook 單人套票</h2>
+            <div class="card-price">$300</div>
+        </div>
+        <div class="card-body">
+            <div class="alert">
+                <i class="fa-solid fa-circle-exclamation"></i> <strong>兌換提醒：</strong><br>
+                於 Klook 購票後，仍須至現場售票口出示憑證兌換實體票券。
+            </div>
+            <div class="item-row">
+                <div>
+                    <div class="item-name">入園門票一份</div>
+                    <div class="item-rule">含全園區參觀權限</div>
+                </div>
+            </div>
+            <div class="item-row">
+                <div>
+                    <div class="item-name">核心設施任選遊玩 2 次</div>
+                    <div class="item-rule">可選：高空漂漂河 或 叢林探險車</div>
+                </div>
+                <span class="tag tag-orange">2次遊玩</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card b1-theme">
+        <div class="card-header">
+            <h2>售票處一</h2>
+            <div class="card-price">$150</div>
+        </div>
+        <div class="card-body">
+            <div class="item-row">
+                <div>
+                    <div class="item-name">碰碰車、飛天機長</div>
+                    <div class="item-name">大笨鐘、瘋狂轉盤</div>
+                    <div class="item-rule">以上項目任選 2 次遊玩</div>
+                </div>
+                <span class="tag tag-blue">任選2次</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card b2-theme">
+        <div class="card-header">
+            <h2>售票處二</h2>
+            <div class="card-price">項目定價</div>
+        </div>
+        <div class="card-body">
+            <div class="item-row">
+                <div>
+                    <div class="item-name">叢林探險車</div>
+                    <div class="item-rule">1 張票 $200｜限單人遊玩一次</div>
+                </div>
+                <span class="tag tag-purple">一次遊玩</span>
+            </div>
+            <div class="item-row">
+                <div>
+                    <div class="item-name">高空漂漂河</div>
+                    <div class="item-rule">1 張票 $200｜限單人遊玩一次</div>
+                </div>
+                <span class="tag tag-purple">一次遊玩</span>
+            </div>
+            <div class="item-row">
+                <div>
+                    <div class="item-name">彩虹滑道、小農夫館、小鴨戲水館</div>
+                    <div class="item-rule">1 張票 $150｜指定單項當日不限次數</div>
+                </div>
+                <span class="tag tag-purple">無限暢玩</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card b3-theme">
+        <div class="card-header">
+            <h2>售票處三</h2>
+            <div class="card-price">$150</div>
+        </div>
+        <div class="card-body">
+            <div class="item-row">
+                <div>
+                    <div class="item-name">坦克戰車、弓箭、空氣槍</div>
+                    <div class="item-rule">以上項目任選 2 次遊玩</div>
+                </div>
+                <span class="tag tag-green">任選2次</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 百果山探索樂園・資訊更新於 2026.05
+</footer>
+
+</body>
+</html>
